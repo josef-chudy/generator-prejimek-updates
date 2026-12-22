@@ -132,6 +132,18 @@
         "sha256": "c8336b0c28cfef2dc44f0eefd01de8b3445bf18251e7bbf1166b5565682f29aa",
         "size": 50249316
       }
+    },
+    {
+      "app_version": "0.79.0-rc1",
+      "channel": "rc",
+      "published_utc": "2026-12-22T13:26:28+00:00",
+      "released": "2026-12-22",
+      "notes": "Nová verze Generátoru přejímek. Před prvním spuštěním se automaticky vytvoří záloha databáze.",
+      "installer": {
+        "url": "https://github.com/josef-chudy/generator-prejimek-updates/releases/download/v0.79.0-rc1/GeneratorPrejimek-Setup.exe",
+        "sha256": "1e6c081bc1b017200c036daad226113f36f7c0b43e0bded5b97eb44764f7e85d",
+        "size": 50251067
+      }
     }
   ]
 }
