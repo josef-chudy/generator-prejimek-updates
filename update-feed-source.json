@@ -204,6 +204,18 @@
         "sha256": "4511622a598a79306d8ac57498140eeb47576273b2f3e3b8912ac77fc8e4f24f",
         "size": 50333525
       }
+    },
+    {
+      "app_version": "0.89.0-rc1",
+      "channel": "rc",
+      "published_utc": "2026-12-23T23:05:51+00:00",
+      "released": "2026-12-24",
+      "notes": "Licence: když Windows označení počítače nevydají nebo ho změní, aplikace upozorní a dál jde zapisovat. Po změně označení, třeba po nové instalaci Windows, máte 30 dní na výměnu licence.\nU dokladů Konrad a Labewood se při importu předvyplní odběratel.\nVyřazení zápisu v LHE chce důvod a před vyřazením se aplikace ještě zeptá.\nDočasné složky s nezašifrovanými daty po přerušené záloze nebo obnově se smažou při dalším spuštění.",
+      "installer": {
+        "url": "https://github.com/josef-chudy/generator-prejimek-updates/releases/download/v0.89.0-rc1/GeneratorPrejimek-Setup.exe",
+        "sha256": "07753f8e9d2722a34f6e2a7a463fdf18bd0a9fe68e6bd53b25a9a9044276f4dc",
+        "size": 50336273
+      }
     }
   ]
 }
