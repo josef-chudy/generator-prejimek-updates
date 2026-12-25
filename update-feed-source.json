@@ -240,6 +240,18 @@
         "sha256": "a1d894c9597dfa25f711082ace9c8435d22b3c7af069a056846d5a1ce038c1c4",
         "size": 65865313
       }
+    },
+    {
+      "app_version": "0.93.0-rc1",
+      "channel": "rc",
+      "published_utc": "2026-12-25T10:42:42+00:00",
+      "released": "2026-12-25",
+      "notes": "Statistiku dodávek Pfeifer teď nahrajete celou najednou, i když má přes 50 stran. Přejímky si vyberete podle střediska a čísla dokladu, které máte v PDF připsané, třeba 66/3. Ty, které už v aplikaci máte, se předem nezaškrtnou. Auto rozdělené mezi střediska se rozpočítá podle objemů v poznámce a před uložením ho potvrdíte. Když v ceníku chybí cena, aplikace napíše která.",
+      "installer": {
+        "url": "https://github.com/josef-chudy/generator-prejimek-updates/releases/download/v0.93.0-rc1/GeneratorPrejimek-Setup.exe",
+        "sha256": "27bd6396b9e052585ce1596b02efc760a0307ea8811a7cc2e71c168263c23f74",
+        "size": 65894874
+      }
     }
   ]
 }
