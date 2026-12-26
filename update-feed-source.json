@@ -276,6 +276,18 @@
         "sha256": "ae506c8931f6b4a9db69b01b80a682669d0cafab9057230518e8c3f7a31657f8",
         "size": 65944060
       }
+    },
+    {
+      "app_version": "0.96.0-rc1",
+      "channel": "rc",
+      "published_utc": "2026-12-26T00:51:17+00:00",
+      "released": "2026-12-25",
+      "notes": "Nový jednotný vzhled a menu podle práce, hledání v celé aplikaci klávesami Ctrl+K. Doklady se nahrávají na jednom místě, i přetažením myší nebo ze sledované složky, a každou nevyúčtovanou přejímku jde rozdělit na víc smluv. Přibyly odvozy z Hasoftu, EUDR čísla, roční výpis pro partnera, činnosti OLH, měsíční přehled, historie cen fabrik, plány dodávek a podklad pro daňovou evidenci. Přehled ukazuje jen to, co čeká na vyřízení. U každé stránky je nápověda pod otazníkem a návod v PDF.",
+      "installer": {
+        "url": "https://github.com/josef-chudy/generator-prejimek-updates/releases/download/v0.96.0-rc1/GeneratorPrejimek-Setup.exe",
+        "sha256": "b50f4334676b6765453e0076ada43a8557f4fabf6390a675ef9d41e11c2bfdca",
+        "size": 66102612
+      }
     }
   ]
 }
