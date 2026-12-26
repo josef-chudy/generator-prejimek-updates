@@ -288,6 +288,18 @@
         "sha256": "b50f4334676b6765453e0076ada43a8557f4fabf6390a675ef9d41e11c2bfdca",
         "size": 66102612
       }
+    },
+    {
+      "app_version": "0.97.0-rc1",
+      "channel": "rc",
+      "published_utc": "2026-12-26T11:37:26+00:00",
+      "released": "2026-12-26",
+      "notes": "Menu je kratší: firma, zálohy, licence, aktualizace, nastavení a návod jsou teď pod jednou položkou Správa a na novou verzi vás aplikace sama upozorní nahoře.\nMěsíční přehled rozlišuje kulatinu, vlákninu a dřeviny a umí ukázat objem, nákup a odhad prodeje a zisku podle ceníků fabrik. U každého měsíce uvidíte, kolik přejímek nešlo ocenit a proč.\nSeznamy dole ukazují, kolik záznamů je skrytých, a ceník, na který nic nenavazuje, jde smazat.\nV Agendě OLH přibyl přehled Práce v lese a přehledy činností a holin za všechny vlastníky. Modul EUDR je vypnutý, správce ho zapne v Nastavení; EUDR čísla u smluv a přejímek fungují dál.",
+      "installer": {
+        "url": "https://github.com/josef-chudy/generator-prejimek-updates/releases/download/v0.97.0-rc1/GeneratorPrejimek-Setup.exe",
+        "sha256": "67eaaf44af8f8274f667a53f3f4b4776e6c2aa6e5f1a69b0e15a88d3e9e076fd",
+        "size": 66141167
+      }
     }
   ]
 }
