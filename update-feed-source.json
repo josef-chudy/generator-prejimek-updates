@@ -300,6 +300,18 @@
         "sha256": "67eaaf44af8f8274f667a53f3f4b4776e6c2aa6e5f1a69b0e15a88d3e9e076fd",
         "size": 66141167
       }
+    },
+    {
+      "app_version": "0.98.0-rc1",
+      "channel": "rc",
+      "published_utc": "2026-12-26T16:51:15+00:00",
+      "released": "2026-12-26",
+      "notes": "Nová stránka Správa → Moduly ukazuje, které části aplikace máte v licenci a zapnuté. Odvozy z Hasoftu se párují podle čísla dokladu a při nejasnosti se aplikace zeptá. Odhad zisku ukazuje, kde chybí doprava nebo nákupní sazba. Tlačítka se v malém okně už nepřekrývají s filtry.",
+      "installer": {
+        "url": "https://github.com/josef-chudy/generator-prejimek-updates/releases/download/v0.98.0-rc1/GeneratorPrejimek-Setup.exe",
+        "sha256": "166812e4dd1d52acab3f1d84477a21fc79cf9a98f6dd8153b93d4c034793504d",
+        "size": 66177807
+      }
     }
   ]
 }
