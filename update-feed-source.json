@@ -384,6 +384,18 @@
         "sha256": "c8883539796d1d988f7a0c2b25bfcf9c9e7c5d01342d37a635047c921838787a",
         "size": 66397437
       }
+    },
+    {
+      "app_version": "0.103.0-rc2",
+      "channel": "rc",
+      "published_utc": "2026-12-28T21:57:41+00:00",
+      "released": "2026-12-28",
+      "notes": "V nabídce můžete zadat i třídy 5a, 5b a 6+. Když přidáte 6+ s jinou cenou a v sekci už je 5+, aplikace nabídne rozdělení na 5a, 5b a 6+, před uložením ukáže souhrn a počká na potvrzení.\nSloučené sloupce mají v názvu celý rozsah, třeba 2a–5+. Přepínač Slučovat stejné ceny ukáže každou třídu zvlášť, i v náhledu a v PDF.\nKdyž řádek v sekci už je, jedním kliknutím otevřete úpravu jeho ceny.\nDokončené nabídky a jejich PDF zůstávají beze změny.",
+      "installer": {
+        "url": "https://github.com/josef-chudy/generator-prejimek-updates/releases/download/v0.103.0-rc2/GeneratorPrejimek-Setup.exe",
+        "sha256": "bc618db817ad428c52c344f20532faaaa28add24bb21abba585566657651a0ae",
+        "size": 66413921
+      }
     }
   ]
 }
