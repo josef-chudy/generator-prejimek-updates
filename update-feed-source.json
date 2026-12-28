@@ -348,6 +348,18 @@
         "sha256": "566c98755f9a3c4a0bb997c0395192e701a629500af33107d37b3677444f9f5d",
         "size": 66332920
       }
+    },
+    {
+      "app_version": "0.100.0-rc3",
+      "channel": "rc",
+      "published_utc": "2026-12-28T17:03:15+00:00",
+      "released": "2026-12-28",
+      "notes": "Kalkulace: řádek, který po dopravě a marži nevychází kladně, už nezastaví celou nabídku. Je označený červeně a do nabídky se vynechá. U každého řádku můžete místo toho zvolit 0 Kč nebo vlastní cenu, nahoře to jde nastavit všem najednou. Volba se uloží s kalkulací a přenese se do nabídky i PDF.\nKalkulace a nabídky mají všude stejný vzhled, i když se něco nepovede. Místo holé hlášky uvidíte, co je špatně, co s tím a tlačítko zpět, a vyplněné údaje zůstanou.\nSmlouva vybraná u kalkulace se nově přenese do nabídky.\nOdvozy: u odvozu bez přejatého množství se nově ukáže objem z konsignace. Srozumitelnější je i popis odvozů bez přejímky.",
+      "installer": {
+        "url": "https://github.com/josef-chudy/generator-prejimek-updates/releases/download/v0.100.0-rc3/GeneratorPrejimek-Setup.exe",
+        "sha256": "91ce7c4ee84b9190f706ffc8a33faeead455f86f9839262c940ef62e408c10e2",
+        "size": 66355783
+      }
     }
   ]
 }
