@@ -312,6 +312,18 @@
         "sha256": "166812e4dd1d52acab3f1d84477a21fc79cf9a98f6dd8153b93d4c034793504d",
         "size": 66177807
       }
+    },
+    {
+      "app_version": "0.99.0-rc3",
+      "channel": "rc",
+      "published_utc": "2026-12-28T08:38:42+00:00",
+      "released": "2026-12-28",
+      "notes": "Nahrávání dokladů přesně řekne, co chybí. Ceník, smlouvu nebo provoz rovnou otevřete, opravíte a vrátíte se ke stejným dokladům bez nového nahrání.\nMěsíční přehled ukazuje, co je potřeba dořešit, a jde filtrovat podle dřeviny, odběratele nebo smlouvy. Položka bez prodejní sazby se do odhadu prodeje a zisku nepočítá, sazba 0 Kč zapsaná v ceníku platí dál. Odhad zisku proto může vyjít jinak než dřív.\nVyfiltrované přejímky stáhnete v jednom PDF, objem je v něm na dvě desetinná místa.\nOdvozy z Hasoftu jdou nahrávat opakovaně bez zdvojení a nejasné shody rozhodujete vy. Plán dodávek může platit pro víc dřevin a sortimentů.\nUložené přejímky, ceníky ani vyúčtování se nemění.",
+      "installer": {
+        "url": "https://github.com/josef-chudy/generator-prejimek-updates/releases/download/v0.99.0-rc3/GeneratorPrejimek-Setup.exe",
+        "sha256": "667ba3a0c40eb52c362d39f38d8c87d6223d9bf4efe8e7a72f4bd742bdc30536",
+        "size": 66314669
+      }
     }
   ]
 }
