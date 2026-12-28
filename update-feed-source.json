@@ -324,6 +324,18 @@
         "sha256": "667ba3a0c40eb52c362d39f38d8c87d6223d9bf4efe8e7a72f4bd742bdc30536",
         "size": 66314669
       }
+    },
+    {
+      "app_version": "0.99.0-rc4",
+      "channel": "rc",
+      "published_utc": "2026-12-28T11:01:29+00:00",
+      "released": "2026-12-28",
+      "notes": "Měsíční export odvozů z Hasoftu nahrajete jednou a přejímky se s ním párují i později, také při importu jednoho dokladu. Nejasnou shodu vždy rozhodnete vy.\nCeník fabriky: všechny prázdné sazby vyplníte jedním tlačítkem a jde to vrátit. Kopie ceníku platí celé nové čtvrtletí.\nNulová cena některého sortimentu už neblokuje nabídku z ostatních cen. Řádky s nulou se do nabídky nepřenesou a aplikace je vypíše.\nU společného auta je u každého ceníku vidět hodnota podílu ještě před uložením.\nUložené přejímky, ceníky, kalkulace ani vyúčtování se nemění.",
+      "installer": {
+        "url": "https://github.com/josef-chudy/generator-prejimek-updates/releases/download/v0.99.0-rc4/GeneratorPrejimek-Setup.exe",
+        "sha256": "dac69e6765fce9ed20d3b8b7c698c111d4c811f00d9f391e44437afb92f1ea65",
+        "size": 66330261
+      }
     }
   ]
 }
