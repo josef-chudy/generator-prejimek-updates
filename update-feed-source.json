@@ -360,6 +360,18 @@
         "sha256": "91ce7c4ee84b9190f706ffc8a33faeead455f86f9839262c940ef62e408c10e2",
         "size": 66355783
       }
+    },
+    {
+      "app_version": "0.101.0-rc2",
+      "channel": "rc",
+      "published_utc": "2026-12-28T20:02:31+00:00",
+      "released": "2026-12-28",
+      "notes": "Nabídka už nepotřebuje partnera. Vytvoříte ji jen na lokalitu, dokončíte a stáhnete v PDF. Partnera přiřadíte konceptu později, z dokončené nabídky mu vytvoříte kopii se stejnými cenami a původní nabídka se nezmění.\r\nSloupec, ve kterém jsou samé nuly, se v nabídce sám skryje v úpravách, v náhledu i v PDF. Tlačítkem Zobrazit ho vrátíte. Jiný sloupec skryjete křížkem v jeho záhlaví, ceny zůstanou uložené.\r\nTloušťkové třídy jsou ve všech nabídkách ve stejném pořadí: 1a, 1a1, 1a2, 1b, 2a a dál.\r\nNového partnera založíte přímo z rozepsané nabídky a vrátíte se do ní s vyplněnými údaji.\r\nDříve dokončené nabídky zůstávají se všemi sloupci. V konceptech se sloupce se samými nulami skryjí hned.",
+      "installer": {
+        "url": "https://github.com/josef-chudy/generator-prejimek-updates/releases/download/v0.101.0-rc2/GeneratorPrejimek-Setup.exe",
+        "sha256": "5f5a24a76f2a6856c54386260311fe4e0d4ca7132ee906e3bfac508e2f617d30",
+        "size": 66372450
+      }
     }
   ]
 }
